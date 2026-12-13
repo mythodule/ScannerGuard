@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SampleGuard</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_sheet">Sheet Sync</string>
+    <string name="nav_settings">Settings</string>
+    <string name="scanner_title">Booth Scanner</string>
+    <string name="scanner_subtitle">Point camera at a Membership barcode or QR pass</string>
+    <string name="manual_id_placeholder">Enter Membership ID (e.g. MBR-1042)</string>
+    <string name="check_and_scan">Verify &amp; Scan</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_body">SampleGuard uses the camera to scan Membership ID barcodes and QR passes in real time.</string>
+    <string name="grant_camera_permission">Enable Camera</string>
+    <string name="status_approved">SAMPLE APPROVED</string>
+    <string name="status_cooldown">COOLDOWN ACTIVE</string>
+    <string name="status_checking">CHECKING DATABASE…</string>
+    <string name="status_override">CREW OVERRIDE LOGGED</string>
+    <string name="next_scan">Scan Next Member</string>
+    <string name="override_allow">Crew Override</string>
+    <string name="sheet_sync_title">Google Sheet Database</string>
+    <string name="activity_title">Booth Scan Feed</string>
+    <string name="settings_title">Cooldown &amp; Booth Setup</string>
+</resources>

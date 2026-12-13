@@ -1,0 +1,6 @@
+{
+  "name": "SampleGuard",
+  "description": "Mobile event booth barcode scanner connected to a Google Sheet database so crew phones can scan Membership IDs and enforce a strict rolling cooldown in real time.",
+  "requestFramePermissions": ["CAMERA"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
